@@ -18,13 +18,30 @@ Discover what resonates on TikTok and enhance your engagement with your audience
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.12` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 TikTok Trending Songs Scraper is a powerful tool that allows you to extract data from trending TikTok songs. To get that data, just insert the URL of the TikTok page or profile and click the "Save & Start" button.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `tiktok-trending-songs-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## What TikTok songs data can I extract?
 
